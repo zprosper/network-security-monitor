@@ -45,7 +45,17 @@ Key views include:
 - Monitoring Sessions
 - Database Protection
 
-*Dashboard screenshots coming soon.*
+### Live Network Monitoring
+
+![Network Security Monitor Dashboard](screenshots/dashboard.png)
+
+### Connection History
+
+![Connection History](screenshots/connection-history.png)
+
+### Application Intelligence
+
+![Application Intelligence](screenshots/application-intelligence.png)
 
 ## 🚀 Getting Started
 
