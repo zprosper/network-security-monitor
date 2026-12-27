@@ -1,0 +1,29 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Private monitoring databases
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Geographic database
+*.mmdb
+
+# Development and historical releases
+development/
+releases/
+Previous Versions/
+
+# Local configuration
+.env
+.env.*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
